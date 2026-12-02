@@ -1033,7 +1033,101 @@
           "spearman": -0.102
         }
       }
+    },
+    "12": {
+      "RB": {
+        "espnProj": {
+          "n": 120,
+          "spearman": 0.893
+        },
+        "marketADP": {
+          "n": 125,
+          "spearman": 0.723
+        },
+        "Smyth": {
+          "n": 60,
+          "spearman": 0.388
+        },
+        "Holka": {
+          "n": 50,
+          "spearman": 0.243
+        }
+      },
+      "WR": {
+        "espnProj": {
+          "n": 185,
+          "spearman": 0.798
+        },
+        "marketADP": {
+          "n": 190,
+          "spearman": 0.666
+        },
+        "Smyth": {
+          "n": 60,
+          "spearman": 0.321
+        },
+        "Holka": {
+          "n": 58,
+          "spearman": 0.425
+        }
+      },
+      "TE": {
+        "espnProj": {
+          "n": 113,
+          "spearman": 0.743
+        },
+        "marketADP": {
+          "n": 122,
+          "spearman": 0.636
+        },
+        "Smyth": {
+          "n": 31,
+          "spearman": 0.171
+        },
+        "Holka": {
+          "n": 18,
+          "spearman": 0.158
+        }
+      },
+      "QB": {
+        "espnProj": {
+          "n": 71,
+          "spearman": 0.933
+        },
+        "marketADP": {
+          "n": 78,
+          "spearman": 0.748
+        },
+        "Smyth": {
+          "n": 29,
+          "spearman": -0.181
+        },
+        "Holka": {
+          "n": 24,
+          "spearman": -0.165
+        }
+      },
+      "D/ST": {
+        "espnProj": {
+          "n": 32,
+          "spearman": 0.268
+        },
+        "marketADP": {
+          "n": 32,
+          "spearman": 0.176
+        }
+      },
+      "K": {
+        "espnProj": {
+          "n": 30,
+          "spearman": 0.371
+        },
+        "marketADP": {
+          "n": 30,
+          "spearman": 0.314
+        }
+      }
     }
   },
-  "generated": "week 11"
+  "generated": "week 12"
 }
