@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T00:39:35.880Z",
+ "generated": "2026-12-16T06:57:09.019Z",
  "season": 2026,
  "iters": 20000,
  "zeroVariance": false,
@@ -9,7 +9,7 @@
  },
  "playoffTeams": 8,
  "myTeamId": 1,
- "matchupsSimulated": 6,
+ "matchupsSimulated": 0,
  "variance": {
   "model": "truncated normal, sd = mean × positional CV",
   "cv": {
@@ -25,15 +25,15 @@
   {
    "id": 1,
    "name": "Team 1",
-   "projWeekly": 119.3,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
-    0.1196,
-    0.3026,
-    0.1142,
-    0.0503,
-    0.4133,
+    1,
+    0,
+    0,
+    0,
+    0,
     0,
     0,
     0,
@@ -41,19 +41,19 @@
     0
    ],
    "top8": 1,
-   "expPts": 1716.8
+   "expPts": 1725.7
   },
   {
    "id": 3,
    "name": "Team 3",
-   "projWeekly": 123.1,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
-    0.17885,
-    0.4319,
-    0.32645,
-    0.0628,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
@@ -62,15 +62,15 @@
     0
    ],
    "top8": 1,
-   "expPts": 1663.7
+   "expPts": 1641.7
   },
   {
    "id": 4,
    "name": "Team 4",
-   "projWeekly": 140,
+   "projWeekly": 0,
    "seedProbs": [
-    0.2111,
-    0.7889,
+    0,
+    1,
     0,
     0,
     0,
@@ -83,57 +83,57 @@
     0
    ],
    "top8": 1,
-   "expPts": 1936.4
+   "expPts": 1966.6
   },
   {
    "id": 7,
    "name": "Team 7",
-   "projWeekly": 131,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
-    0.0049,
-    0.0592,
-    0.4157,
-    0.4024,
-    0.0633,
-    0.0545,
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
     0,
     0,
     0,
     0
    ],
    "top8": 1,
-   "expPts": 1625.8
+   "expPts": 1594.3
   },
   {
    "id": 8,
    "name": "Team 8",
-   "projWeekly": 115.9,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
     0,
     0,
-    0.0545,
-    0.409,
-    0.4732,
-    0.0633,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0,
     0
    ],
    "top8": 1,
-   "expPts": 1489.5
+   "expPts": 1488.8
   },
   {
    "id": 10,
    "name": "Team 10",
-   "projWeekly": 122.9,
+   "projWeekly": 0,
    "seedProbs": [
-    0.7889,
-    0.2111,
+    1,
+    0,
     0,
     0,
     0,
@@ -146,54 +146,54 @@
     0
    ],
    "top8": 1,
-   "expPts": 1674.6
-  },
-  {
-   "id": 13,
-   "name": "Team 13",
-   "projWeekly": 124.4,
-   "seedProbs": [
-    0,
-    0,
-    0.69665,
-    0.2063,
-    0.08915,
-    0.0079,
-    0,
-    0,
-    0,
-    0,
-    0,
-    0
-   ],
-   "top8": 1,
-   "expPts": 1691.4
+   "expPts": 1637.8
   },
   {
    "id": 11,
    "name": "Team 11",
-   "projWeekly": 94.1,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
     0,
     0,
     0,
-    0.0676,
-    0.0502,
-    0.8811,
-    0.0011,
+    0,
+    0,
+    1,
+    0,
     0,
     0,
     0
    ],
-   "top8": 0.9989,
-   "expPts": 1651.6
+   "top8": 1,
+   "expPts": 1637.1
+  },
+  {
+   "id": 13,
+   "name": "Team 13",
+   "projWeekly": 0,
+   "seedProbs": [
+    0,
+    0,
+    0,
+    1,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "top8": 1,
+   "expPts": 1688
   },
   {
    "id": 2,
    "name": "Team 2",
-   "projWeekly": 111.3,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
@@ -202,19 +202,19 @@
     0,
     0,
     0,
-    0.0011,
-    0.9536,
-    0.0453,
+    0,
+    1,
+    0,
     0,
     0
    ],
-   "top8": 0.0011,
-   "expPts": 1569
+   "top8": 0,
+   "expPts": 1581.1
   },
   {
    "id": 6,
    "name": "Team 6",
-   "projWeekly": 109.8,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
@@ -226,16 +226,16 @@
     0,
     0,
     0,
-    0.01175,
-    0.98825
+    0,
+    1
    ],
    "top8": 0,
-   "expPts": 1380.5
+   "expPts": 1373
   },
   {
    "id": 9,
    "name": "Team 9",
-   "projWeekly": 101.4,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
@@ -246,17 +246,17 @@
     0,
     0,
     0,
-    0.0015,
-    0.98675,
-    0.01175
+    0,
+    1,
+    0
    ],
    "top8": 0,
-   "expPts": 1443.1
+   "expPts": 1445
   },
   {
    "id": 12,
    "name": "Team 12",
-   "projWeekly": 106.6,
+   "projWeekly": 0,
    "seedProbs": [
     0,
     0,
@@ -266,13 +266,13 @@
     0,
     0,
     0,
-    0.0453,
-    0.9532,
-    0.0015,
+    0,
+    1,
+    0,
     0
    ],
    "top8": 0,
-   "expPts": 1525
+   "expPts": 1500.2
   }
  ]
 }
